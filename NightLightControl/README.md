@@ -2,7 +2,7 @@
 Control a night light such as the [ThirdReality Multi-Function Night Light](https://thirdreality.com/product/multi-function-night-light/)
 based on the status of a door / window / gate, motion sensor, and ambient light.
 
-**Version v2026.02.09**
+**Version v2026.12.29**
 
 This blueprint adds an automation which will turn a night light on at
 a particular colour if a door / window / gate is open, allowing you to see
